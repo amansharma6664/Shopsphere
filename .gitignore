@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+.env
+backend/.env
+frontend/.env
+backend/src/main/resources/static/
+.idea/
+.vscode/
+*.log

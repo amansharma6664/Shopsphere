@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset="1" stop-color="#f3cf70"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d6cdf"/><stop offset="1" stop-color="#8a4fd8"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#0b2a2a" flood-opacity=".28"/></filter>
+</defs>
+<rect width="600" height="450" fill="url(#bg)"/>
+<circle cx="500" cy="80" r="130" fill="#ffffff" opacity=".35"/><circle cx="70" cy="390" r="110" fill="#ffffff" opacity=".3"/><circle cx="545" cy="365" r="40" fill="#ffffff" opacity=".35"/>
+<ellipse cx="300" cy="392" rx="175" ry="17" fill="#0b2a2a" opacity=".14"/>
+<g filter="url(#sh)">
+<rect x="206" y="132" width="214" height="196" fill="#7a5cc7"/>
+<ellipse cx="420" cy="230" rx="30" ry="98" fill="#6247b2"/>
+<rect x="300" y="132" width="26" height="196" fill="#2b3440"/><rect x="300" y="132" width="26" height="40" fill="#3b4656"/>
+<ellipse cx="206" cy="230" rx="30" ry="98" fill="#8e72dc"/>
+<g fill="none" stroke="#6247b2" stroke-width="7"><ellipse cx="206" cy="230" rx="22" ry="80"/><ellipse cx="206" cy="230" rx="14" ry="60"/><ellipse cx="206" cy="230" rx="7" ry="38"/></g>
+<path d="M240 162 H292 M338 162 H400" stroke="#9d85e8" stroke-width="6" stroke-linecap="round"/></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4eeff"/><stop offset="1" stop-color="#b4c9f4"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d6cdf"/><stop offset="1" stop-color="#8a4fd8"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#0b2a2a" flood-opacity=".28"/></filter>
+</defs>
+<rect width="600" height="450" fill="url(#bg)"/>
+<circle cx="500" cy="80" r="130" fill="#ffffff" opacity=".35"/><circle cx="70" cy="390" r="110" fill="#ffffff" opacity=".3"/><circle cx="545" cy="365" r="40" fill="#ffffff" opacity=".35"/>
+<ellipse cx="300" cy="392" rx="175" ry="17" fill="#0b2a2a" opacity=".14"/>
+<g filter="url(#sh)">
+<path d="M424 252 C470 252 480 330 520 322" stroke="#1b2433" stroke-width="9" fill="none" stroke-linecap="round"/>
+<rect x="176" y="146" width="250" height="136" rx="26" fill="#33425a"/>
+<rect x="176" y="146" width="250" height="40" rx="26" fill="#3d4e69"/>
+<rect x="424" y="200" width="14" height="32" rx="4" fill="#161e2b"/>
+<g fill="#35d0a5"><rect x="204" y="206" width="30" height="14" rx="4"/><rect x="242" y="206" width="30" height="14" rx="4"/><rect x="280" y="206" width="30" height="14" rx="4"/></g><rect x="318" y="206" width="30" height="14" rx="4" fill="#52627c"/>
+<text x="204" y="262" fill="#cfd9e8" font-size="20" font-weight="700" font-family="Segoe UI, Helvetica, Arial, sans-serif">20000 mAh</text></g>
+</svg>
